@@ -1,22 +1,22 @@
 package homework.h11;
 
 public class T2 {
-    public int majorityElement(int[] nums) {
-        int candidate = 0;
-        int count = 0;
+  public int majorityElement(int[] nums) {
+    int candidate = 0;
+    int count = 0;
 
-        for (int n : nums) {
-            if (count == 0) {
-                candidate = n;
-            }
+    for (int n : nums) {
+      if (count == 0) {
+        candidate = n;
+      }
 
-            if (n == candidate) {
-                count++;
-            } else {
-                count--;
-            }
-        }
-
-        return candidate;
+      if (n == candidate) {
+        count++;
+      } else {
+        count--;
+      }
     }
+
+    return candidate;
+  }
 }
